@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="styles/bootstrap.min.css">
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+  
+
+<div class=" page vh-100 d-flex justify-content-center align-items-center " >
+    <div   class=" cont d-flex  flex-column bg-light justify-content-between text-center gap-2">
+       <div>
+         <input>
+       </div>
+        <div class="but">
+            <button onclick="print('7')">7</button>
+            <button onclick="print('8')">8</button>
+            <button onclick="print('9')">9</button>
+            <button onclick="print('+')">+</button>
+        </div>
+         <div class="but">
+            <button onclick="print('4')">4</button>
+            <button onclick="print('5')">5</button>
+            <button onclick="print('6')">6</button>
+            <button onclick="print('-')">-</button>
+        </div>
+         <div class="but">
+            <button onclick="print('1')">1</button>
+            <button onclick="print('2')">2</button>
+            <button onclick="print('3')">3</button>
+            <button onclick="print('*')">*</button>
+        </div>
+         <div class="but">
+            <button onclick="print('0')">0</button>
+            <button onclick="print('/')">/</button>
+            <button onclick="del()" class=" del text-light ">del</button>
+            <button class=" C text-light ">C</button>
+        </div>
+        <div>
+            <button class="equal">=</button>
+        </div>
+    </div>
+</div>   
+
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+     <script src="js/index.js"></script>
+
+</body>
+</html>

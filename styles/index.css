@@ -1,0 +1,52 @@
+.page{
+    background-color: rgb(211, 215, 255);
+}
+.cont{
+  background: white;
+  border-radius: 10px;
+  box-shadow: 5px 10px 15px rgba(0,0,0,0.3 );
+}
+button:not(.equal) {
+  border-radius: 50%;
+  background:rgb(198, 195, 195);
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+}
+
+.but{
+  display: flex;
+  justify-content: space-evenly;
+
+}
+input{
+padding: 1.2rem;
+margin: 0.7rem;
+border-radius: 4px;
+background: rgb(203, 5, 5);
+border: none;
+outline: none;
+color: white;
+font-weight: bold;
+  }
+
+.equal{
+    width: 90%;
+    padding:0.3rem;
+    border-radius: 4px;
+    margin:0.7rem ;
+    background: green;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+  }
+
+  .but .del{
+    background: rgb(119, 5, 5);
+  }
+
+  .but .C{
+    background: rgb(203, 5, 5);
+  }
